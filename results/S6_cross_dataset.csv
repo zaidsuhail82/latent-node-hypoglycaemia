@@ -1,0 +1,17 @@
+Model,K,adaptation,how,subjects,RMSE@30,F1@30,RMSE@60,F1@60
+LatentNODE,0,none (zero shot),none,25,21.36,0.257,33.28,0.12
+LatentNODE,1,1 days,z_pers only,25,21.19,0.243,32.27,0.088
+LatentNODE,3,3 days,z_pers only,25,20.51,0.242,31.24,0.086
+LatentNODE,7,7 days,z_pers only,25,20.21,0.26,30.41,0.089
+LSTM,0,none (zero shot),none,25,24.85,0.222,34.61,0.104
+LSTM,1,1 days,fine tune all weights,25,27.65,0.226,38.66,0.134
+LSTM,3,3 days,fine tune all weights,25,26.79,0.239,37.17,0.134
+LSTM,7,7 days,fine tune all weights,25,25.71,0.249,35.47,0.133
+GRU,0,none (zero shot),none,25,22.2,0.256,32.24,0.119
+GRU,1,1 days,fine tune all weights,25,24.79,0.259,34.64,0.124
+GRU,3,3 days,fine tune all weights,25,24.23,0.266,33.65,0.162
+GRU,7,7 days,fine tune all weights,25,22.99,0.29,32.16,0.168
+Transformer,0,none (zero shot),none,25,21.35,0.245,31.9,0.098
+Transformer,1,1 days,fine tune all weights,25,25.15,0.248,36.36,0.118
+Transformer,3,3 days,fine tune all weights,25,23.89,0.24,34.67,0.116
+Transformer,7,7 days,fine tune all weights,25,22.85,0.24,32.58,0.132
