@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the dissertation as below."
+title: "Latent Neural ODEs for Hypoglycaemia Prediction in Type 1 Diabetes"
+authors:
+  - family-names: Suhail
+    given-names: Muhammad Zaid
+repository-code: "https://github.com/zaidsuhail82/latent-node-hypoglycaemia"
+license: MIT
+date-released: 2026-12-08
+keywords:
+  - neural ordinary differential equations
+  - type 1 diabetes
+  - hypoglycaemia prediction
+  - continuous glucose monitoring
+  - personalisation
+preferred-citation:
+  type: thesis
+  thesis-type: "MSc dissertation"
+  title: "Latent Neural ODEs for Hypoglycaemia Prediction in Type 1 Diabetes from Real-World Continuous Glucose Monitoring Data"
+  authors:
+    - family-names: Suhail
+      given-names: Muhammad Zaid
+  institution:
+    name: London South Bank University
+  year: 2026
+  url: "https://github.com/zaidsuhail82/latent-node-hypoglycaemia"

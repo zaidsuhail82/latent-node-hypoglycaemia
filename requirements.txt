@@ -1,0 +1,8 @@
+# The notebook (run on Google Colab, where most of these are preinstalled)
+torch
+torchdiffeq
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib

@@ -1,0 +1,17 @@
+# data is never committed: see data/README.md
+data/*
+!data/README.md
+*.xml
+OhioT1DM/
+AZT1DM/
+
+# python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# system
+.DS_Store
+Thumbs.db
+desktop.ini
